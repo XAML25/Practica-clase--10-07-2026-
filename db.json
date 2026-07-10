@@ -1,0 +1,88 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true
+    },
+    {
+      "id": 2,
+      "nombre": "Mouse",
+      "precio": 12.5,
+      "disponible": false
+    },
+    {
+      "id": 3,
+      "nombre": "Monitor",
+      "precio": 180,
+      "disponible": true
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 4
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 5
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 6
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 7
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 8
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 9
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 10
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 11
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 12
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 13
+    },
+    {
+      "nombre": "Teclado",
+      "precio": 25.9,
+      "disponible": true,
+      "id": 14
+    }
+  ]
+}
